@@ -1,0 +1,29 @@
+{
+  "name": "teja-priyan-showreel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertical product Reels and covers built with Remotion (TRACE, Hopkey)",
+  "scripts": {
+    "studio": "remotion studio",
+    "check": "tsc --noUnusedLocals --noUnusedParameters --noEmit",
+    "render:ainews": "remotion render AiNewsReel out/AI-Nov2026-Reel.mp4 --codec=h264 --crf=17",
+    "render:trace": "remotion render TraceReel out/TRACE-Reel.mp4 --codec=h264 --crf=17",
+    "render:hopkey": "remotion render HopkeyReel out/Hopkey-Reel.mp4 --codec=h264 --crf=17",
+    "render:tejamodel": "remotion render TejaModelReel out/Tejapriyan8B-Reel.mp4 --codec=h264 --crf=17",
+    "render:glitchroom": "remotion render GlitchRoomReel out/GLITCHROOM-Reel.mp4 --codec=h264 --crf=17",
+    "render:typecraft": "remotion render TypecraftReel out/TYPECRAFT-Reel.mp4 --codec=h264 --crf=17"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/media-utils": "4.0.551",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^5.6.0"
+  }
+}
