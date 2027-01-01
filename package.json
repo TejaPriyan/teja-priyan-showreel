@@ -14,12 +14,12 @@
     "render:typecraft": "remotion render TypecraftReel out/TYPECRAFT-Reel.mp4 --codec=h264 --crf=17"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.551",
-    "@remotion/google-fonts": "4.0.551",
-    "@remotion/media-utils": "4.0.551",
+    "@remotion/cli": "4.0.552",
+    "@remotion/google-fonts": "4.0.552",
+    "@remotion/media-utils": "4.0.552",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.551"
+    "remotion": "4.0.552"
   },
   "devDependencies": {
     "@types/react": "19.3.4",
